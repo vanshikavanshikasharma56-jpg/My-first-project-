@@ -1,10 +1,18 @@
-My First Project 
+#My First Project 
 
-Project Management 
+##about
 This is my first GitHub Project 
 
-Project Goals 
-• Learn Project Management 
-• Understand GitHub 
-• Manage Project task 
-• Improving Technical skills 
+##project description
+This project is designed 
+to manage student records
+
+##features
+- student name 
+- roll no.
+- course 
+- marks 
+
+#author
+student 
+
